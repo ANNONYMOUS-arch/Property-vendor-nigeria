@@ -1,0 +1,6 @@
+{
+  "name": "Property Vendor Nigeria",
+  "description": "Real estate services and quality building materials supplier in Benin City, Edo State, Nigeria. Property sales, appraisals, project management, inspections, cement, ceiling boards, iron rods, and swimming pools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
